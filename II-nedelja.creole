@@ -1,5 +1,7 @@
 **2.nedelja projekta**
 
+Uradjeno:
+
 Napisana funkcija kretanja lopte odbijanjem od stranica prozora.
 Napravljena deoba lopte na dve lopte duplo manjeg precnika i napisana funkcija njihove kolizije.
 

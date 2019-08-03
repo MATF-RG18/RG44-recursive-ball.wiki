@@ -1,5 +1,7 @@
 **1.nedelja projekta**
 
+_Uradjeno:_
+
 Postavljena kamera i osvetljenje, iscrtan model lopte i uradjena simulacija proizvoljnog kretanja modela u okviru prozora.
 
 **Plan za sledecu nedelju**

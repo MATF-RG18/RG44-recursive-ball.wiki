@@ -12,4 +12,4 @@ _Uradjeno:_
 
 Poboljsavanje modela igraca i njegova kolizija sa objektima.
 
-![Izgled projekta](file:///home/jovana/Documents/Grafika/RG44-recursive-ball/RG44-recursive-ball/Screenshots/Screenshot%20from%202019-08-03%2018-44-56.png)
+![Izgled projekta](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/Screenshot%20from%202019-08-03%2018-03-14.png)

@@ -1,4 +1,4 @@
-**1.nedelja projekta**
+**1.izvestaj projekta**
 
 _Uradjeno:_
 

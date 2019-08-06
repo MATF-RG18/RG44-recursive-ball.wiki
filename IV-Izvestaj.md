@@ -6,6 +6,8 @@ _Uradjeno:_
 
 * Implementirana kolizija igraca sa zidovima i loptama.
 
+* Postavljenja teksutra lopti.
+
 **Plan za narednu nedelju**
 
 Dodavanje izbora nivoa i poboljsanje izgleda oruzja.

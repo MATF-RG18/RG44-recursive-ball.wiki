@@ -9,4 +9,7 @@ _Uradjeno:_
 **Plan za narednu nedelju**
 
 Dodavanje izbora nivoa i poboljsanje izgleda oruzja.
+
+**Izgled projekta**
+
 ![Nova verzija igraca](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/IgracV1.png)

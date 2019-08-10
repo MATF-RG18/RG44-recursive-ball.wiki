@@ -16,11 +16,11 @@ Srediti prelazak sa nivoa na nivo.
 
 **Izgled projekta**
 
-**GameStart**
+
 [GameStart](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/game_start.png)
 
-**GameOver**
+
 [GameOver](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/game_end.png)
 
-**Level3**
+
 [Level 3](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/level3.png)

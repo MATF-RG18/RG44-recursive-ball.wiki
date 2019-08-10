@@ -5,9 +5,9 @@ _Uradjeno:_
 * Postavljena tekstura za pocetak i kraj igrice.
 
 * Implementirana 3 nivoa.
-   *1.nivo - veci precnik lopte i manja brzina 
-   *2.nivo - manji precnik i veca brzina
-   *3.nivo - manji precnik, veca brzina i spustanje plafona
+   * 1.nivo - veci precnik lopte i manja brzina 
+   * 2.nivo - manji precnik i veca brzina
+   * 3.nivo - manji precnik, veca brzina i spustanje plafona
 
 
 **Plan za narednu nedelju**

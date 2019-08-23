@@ -18,16 +18,18 @@ _Uradjeno:_
 **Izgled projekta**
 
 ** Start **
+
 ![Start](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/start.png)
 
-** Fire weapon **
+**Fire weapon**
 
 ![Fire Weapon](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/player_fire.png)
 
-** Next Level ** 
+** Next Level **
 
 ![Next Level](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/next_level.png)
 
 ** Game Win **
+
 ![Win](https://github.com/MATF-RG18/RG44-recursive-ball/blob/master/Screenshots/win.png)
 

@@ -1,4 +1,4 @@
-**5. izvestaj projekta**
+**6. izvestaj projekta**
 
 _Uradjeno:_
 

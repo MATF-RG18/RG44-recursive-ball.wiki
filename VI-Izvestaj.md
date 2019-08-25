@@ -9,12 +9,6 @@ _Uradjeno:_
 * Promenjen nacin ispaljivanja lasera. Igracu je oruzje leva ruka, koja ispaljuje plavi laser.
 
 
-**Plan za narednu nedelju**
-
-* Uvodjenje skora.
-
-* Moguce doterivanje igre.
-
 **Izgled projekta**
 
 **Start**
